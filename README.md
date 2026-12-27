@@ -1,42 +1,46 @@
-# AI 内容工厂
+# xhs-content-engine
 
-一句话命令生成「AI 内容工厂」主题的小红书图文卡片。别人装了就能用，改自己的管道描述就行。
+**AI Content Factory** — one command turns your automation pipeline into a 6-card Xiaohongshu post set. Install, describe your pipeline, publish.
 
-## 安装
+> Agent Skill for [Claude Code](https://claude.com/claude-code): `gh skill install summersalt827/xhs-content-engine`
 
-```bash
-gh skill install summersalt827/xhs-content-engine
-```
+## Triggers
 
-## 触发词
+- `生成 AI 内容工厂卡片` (generate AI content factory cards)
+- `帮我做一套工具介绍的卡片` (make a tool-intro card set)
+- `把我的自动化管道做成小红书` (turn my automation pipeline into Xiaohongshu cards)
 
-- `生成 AI 内容工厂卡片`
-- `帮我做一套工具介绍的卡片`
-- `把我的自动化管道做成小红书`
+## What you get
 
-## 你会得到
+- 6 card PNGs (cover + p1–p5), 1080×1440 @2x
+- Ready-to-publish Xiaohongshu copy (title + body + hashtags)
+- Unified purple "AI Skills" design system (`#2f4bf0`)
 
-- 6 张卡片 PNG（封面 + p1~p5），1080×1440 @2x
-- 完整小红书发布文案（标题 + 正文 + 标签）
-- 统一紫色 AI Skills 风格（`#2f4bf0`）
+## Card structure
 
-## 卡片结构
+| Card | Content |
+|------|---------|
+| cover | Dual-engine preview + pipeline tagline |
+| p1 | From manual to automated (Before/After) |
+| p2 | Engine 1: core pipeline deep dive |
+| p3 | Engine 2: auxiliary pipeline deep dive |
+| p4 | Comparison table + shared infrastructure |
+| p5 | 3-step install guide |
 
-| 卡片 | 内容 |
-|------|------|
-| cover | 双引擎预览 + 管道标签 |
-| p1 | 从手动到自动化（Before/After）|
-| p2 | 引擎一：核心管道深度拆解 |
-| p3 | 引擎二：辅助管道深度拆解 |
-| p4 | 对比表 + 共享基础设施 |
-| p5 | 3 步安装指南 |
-
-## 组件库
+## Component library
 
 `title-block` `cn-block` `compare-row` `steps-list` `layers` `pipes` `insight-blue` `insight-box` `engines` `reqs` `code-block` `choices`
 
-## 自定义
+## Customize
 
-- **颜色**: 改 `--accent` 变量
-- **卡片数**: 默认 6 张，可增减
-- **管道数**: 1-3 个引擎均可
+- **Colors**: change the `--accent` variable
+- **Card count**: 6 by default, add or remove
+- **Pipelines**: 1–3 engines supported
+
+## Who this is for
+
+Content creators and indie builders running AI automation pipelines (newsletters, report generators, knowledge workflows) who want a zero-effort content distribution layer. Reusable across any pipeline — swap the description, regenerate the cards.
+
+## License
+
+MIT
